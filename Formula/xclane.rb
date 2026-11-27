@@ -4,7 +4,6 @@ class Xclane < Formula
   version "0.2.3"
   license "MIT"
 
-  depends_on :macos
   depends_on macos: :sequoia
 
   on_arm do
