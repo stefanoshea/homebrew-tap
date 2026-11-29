@@ -8,7 +8,7 @@ class Xclane < Formula
 
   on_arm do
     url "https://github.com/stefanoshea/xclane/releases/download/v#{version}/xclane-v#{version}-macos-arm64.tar.gz"
-    sha256 "22e69f94b199d3044528172bce5b1f0ec0d01f50b9ddad373d20af9e7b9ed8b1"
+    sha256 "38bf64bc7aa788fac12b2fe62e59cdf28f6974d0b8f61277a875199e522be807"
   end
 
   on_intel do
