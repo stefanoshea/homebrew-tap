@@ -1,19 +1,19 @@
 class Xclane < Formula
   desc "Native Swift Xcode build coordinator with warm slots and simulator pooling"
   homepage "https://github.com/stefanoshea/xclane"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   depends_on macos: :sequoia
 
   on_arm do
     url "https://github.com/stefanoshea/xclane/releases/download/v#{version}/xclane-v#{version}-macos-arm64.tar.gz"
-    sha256 "857dd0cce1c84c21b151e5ea3b2ca714f7ca5c6296a39c7b70d1c378cfb7e5a2"
+    sha256 "22e69f94b199d3044528172bce5b1f0ec0d01f50b9ddad373d20af9e7b9ed8b1"
   end
 
   on_intel do
     url "https://github.com/stefanoshea/xclane/archive/refs/tags/v#{version}.tar.gz"
-    sha256 "d29308ae52080334327b2530c778637dfba0467b85d60a30e2aa9f42099f516c"
+    sha256 "5c7aafe5ebdca840a7e296047d7028c874769a90bbbe6d53bcddece8b9045bca"
   end
 
   def install
